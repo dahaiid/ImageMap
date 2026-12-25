@@ -1,0 +1,1 @@
+ImageMap是一款在WindowsPC上运行的exe程序，该程序实现读取拍摄的照片exif信息，并在地图上打点显示，可一键导出照片的exif信息功能，可在软件上操作更新照片的经纬度、高度等信息；可直接下载ImageMap.exe在PC直接运行，ImageExif.zip为源码文件
